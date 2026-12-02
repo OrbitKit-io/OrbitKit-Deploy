@@ -92,14 +92,14 @@ jobs:
       ORBITKIT_API_KEY: ${{ secrets.ORBITKIT_API_KEY }}
       ORBITKIT_APP_ID: ${{ vars.ORBITKIT_APP_ID }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
 
       - name: Update privacy policy
-        run: npx orbitkit policy set privacy-policy.json
+        run: npx @orbitkit-io/cli policy set privacy-policy.json
 
       - name: Deploy
         uses: OrbitKit-io/OrbitKit-Deploy@v1
