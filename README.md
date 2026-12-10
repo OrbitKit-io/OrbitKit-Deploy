@@ -3,7 +3,9 @@
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/OrbitKit-io/OrbitKit-Deploy?color=blue)](https://github.com/OrbitKit-io/OrbitKit-Deploy/releases)
 
-A GitHub Action that deploys your [OrbitKit](https://orbitkit.io) app site — privacy policies, support pages, data deletion pages, app site association files, and more — straight from your CI/CD pipeline.
+A GitHub Action that deploys your [OrbitKit](https://orbitkit.io) app site straight from your CI/CD pipeline: the privacy policy, support and account deletion pages, the AASA file for iOS Universal Links, assetlinks.json for Android App Links, and the rest of what your App Store and Google Play listings link to.
+
+Full documentation: [orbitkit.io/api/github-action](https://orbitkit.io/api/github-action/).
 
 ## Usage
 
@@ -16,9 +18,9 @@ A GitHub Action that deploys your [OrbitKit](https://orbitkit.io) app site — p
 
 ## Setup
 
-1. **Get your API key** from the [OrbitKit Dashboard](https://orbitkit.io/dashboard) under Settings → API Keys
-2. **Add it as a GitHub secret** in your repo: Settings → Secrets → Actions → `ORBITKIT_API_KEY`
-3. **Add your app ID** as a variable: Settings → Variables → Actions → `ORBITKIT_APP_ID`
+1. **Get your API key** on the [Account page](https://orbitkit.io/account/) → API Keys (type a name, click Create Key). Creating a key requires a card saved as your payment method (Payment Method → Add Payment Method on the same page; saving a card doesn't charge it). Deploying also needs an active subscription, and publishing an app that isn't live yet needs a free slot under your tier's limit of published sites.
+2. **Add it as a GitHub secret** in your repo: Settings → Secrets and variables → Actions → Secrets → New repository secret → `ORBITKIT_API_KEY`
+3. **Add your app ID** as a variable: Settings → Secrets and variables → Actions → Variables → `ORBITKIT_APP_ID`
 
 ## Inputs
 
@@ -32,8 +34,8 @@ A GitHub Action that deploys your [OrbitKit](https://orbitkit.io) app site — p
 
 | Output | Description |
 |--------|-------------|
-| `site-url` | The deployed site URL |
-| `deployed-at` | Deploy timestamp |
+| `site-url` | The deployed site URL (e.g., `https://sites.orbitkit.io/my-app/`) |
+| `deployed-at` | Deploy timestamp (Unix epoch milliseconds) |
 
 ## Examples
 
