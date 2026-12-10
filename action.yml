@@ -1,5 +1,5 @@
 name: 'OrbitKit Deploy'
-description: 'Deploy your OrbitKit app site (privacy policy, support, AASA, and more)'
+description: 'Deploy your OrbitKit app site: privacy policy, support and deletion pages, AASA and assetlinks.json'
 branding:
   icon: 'upload-cloud'
   color: 'blue'
